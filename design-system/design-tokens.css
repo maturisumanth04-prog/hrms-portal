@@ -1,0 +1,160 @@
+/* ============================================================
+   HRMS PORTAL — DESIGN TOKENS
+   Derived from the HRMS Portal Brand Kit.
+   Brand values are taken straight from the logo SVGs; the
+   functional set is extended for product UI and marked below.
+   ============================================================ */
+
+:root{
+
+  /* ---- BRAND · straight from the logo artwork ---- */
+  --oi-blue:            #1094D2;   /* atom orbit + rule lines — primary */
+  --oi-indigo:          #375DA8;   /* vertical orbit — deep / secondary */
+  --oi-red:             #E21F27;   /* atom orbit — accent, used sparingly */
+  --oi-black:           #111111;   /* wordmark */
+  --oi-grey:            #666666;   /* tagline */
+  --oi-grey-light:      #C7CCD6;   /* tagline on dark */
+
+  /* ---- BRAND TINTS ---- */
+  --oi-blue-700:        #0A6FA1;
+  --oi-blue-600:        #1094D2;
+  --oi-blue-500:        #3FB0E8;
+  --oi-blue-100:        #D3EDF9;
+  --oi-blue-50:         #EDF7FC;
+  --oi-indigo-700:      #2A477F;
+  --oi-indigo-600:      #375DA8;
+  --oi-indigo-50:       #EEF2FA;
+  --oi-red-700:         #B5161D;
+  --oi-red-50:          #FDECEC;
+
+  /* ---- NEUTRALS ---- */
+  --ink:                #111111;
+  --ink-70:             #4A4A4A;
+  --ink-50:             #666666;
+  --ink-30:             #9AA3AE;
+  --line:               #C7CCD6;
+  --hair:               #E6E9EF;
+  --wash:               #F5F7FA;
+  --surface:            #FFFFFF;
+  --surface-raised:     #FFFFFF;
+
+  /* ---- PANEL · dark brand surfaces ---- */
+  --panel:              #0C1A2E;
+  --panel-deep:         #060F1C;
+  --on-panel:           #FFFFFF;
+  --on-panel-dim:       #C7CCD6;
+
+  /* ---- FUNCTIONAL · extended for product UI, not in the kit ---- */
+  --success:            #0E8A5F;
+  --success-50:         #E7F5EF;
+  --warning:            #B87503;
+  --warning-50:         #FDF3E3;
+  --danger:             var(--oi-red);
+  --danger-50:          var(--oi-red-50);
+  --info:               var(--oi-blue);
+  --info-50:            var(--oi-blue-50);
+
+  /* ---- MODULE KEYS · one hue per portal module ---- */
+  --mod-hr:             #375DA8;
+  --mod-it:             #1094D2;
+  --mod-inventory:      #0E8A5F;
+  --mod-admin:          #4A4A4A;
+
+  /* ---- TYPE ---- */
+  --font: 'Manrope', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif;
+  --fs-display: 40px;  --lh-display: 48px;  --ls-display: -0.02em;
+  --fs-h1:      32px;  --lh-h1:      40px;  --ls-h1:      -0.02em;
+  --fs-h2:      24px;  --lh-h2:      32px;  --ls-h2:      -0.015em;
+  --fs-h3:      20px;  --lh-h3:      28px;  --ls-h3:      -0.01em;
+  --fs-h4:      18px;  --lh-h4:      26px;  --ls-h4:      -0.01em;
+  --fs-body-lg: 16px;  --lh-body-lg: 26px;
+  --fs-body:    14px;  --lh-body:    22px;
+  --fs-label:   13px;  --lh-label:   18px;  --ls-label:   0.01em;
+  --fs-caption: 12px;  --lh-caption: 16px;  --ls-caption: 0.01em;
+  --fs-overline:11px;  --lh-overline:14px;  --ls-overline:0.12em;
+  --w-regular: 400; --w-medium: 500; --w-semibold: 600; --w-bold: 700; --w-extrabold: 800;
+
+  /* ---- SPACE · 4pt base ---- */
+  --s-1:4px; --s-2:8px;  --s-3:12px; --s-4:16px; --s-5:20px;
+  --s-6:24px; --s-8:32px; --s-10:40px; --s-12:48px; --s-16:64px; --s-20:80px;
+
+  /* ---- RADIUS ---- */
+  --r-sm:6px; --r-md:10px; --r-lg:14px; --r-xl:20px; --r-pill:999px;
+
+  /* ---- ELEVATION ---- */
+  --e-1: 0 1px 2px rgba(17,17,17,.06), 0 1px 3px rgba(17,17,17,.04);
+  --e-2: 0 4px 12px rgba(17,17,17,.08), 0 1px 3px rgba(17,17,17,.05);
+  --e-3: 0 16px 40px rgba(17,17,17,.12), 0 2px 8px rgba(17,17,17,.06);
+  --e-brand: 0 6px 18px -6px rgba(16,148,210,.55);
+  --focus: 0 0 0 3px var(--oi-blue-100);
+
+  /* ---- PRIMARY ACTION · bg + its text colour ---- */
+  --action-bg:  #1094D2;
+  --action-fg:  #FFFFFF;
+
+  /* ---- CONTROL SIZES ---- */
+  --control-h: 48px;     /* desktop input + primary button */
+  --control-h-sm: 36px;  /* table filters, toolbar */
+  --control-h-mobile: 50px;
+
+  /* ---- LAYOUT ---- */
+  --page-max: 1440px;
+  --page-margin: 64px;
+  --gutter: 24px;
+  --columns: 12;
+  --sidebar-w: 260px;
+  --topbar-h: 64px;
+  --form-col: 400px;
+}
+
+/* ============================================================
+   DARK THEME — set data-theme="dark" on <html> or <body>
+   ============================================================ */
+[data-theme="dark"]{
+  --ink:            #F4F7FA;
+  --ink-70:         #C7CCD6;
+  --ink-50:         #8D99A6;
+  --ink-30:         #5E6B7A;
+  --line:           #273340;
+  --hair:           #1B2531;
+  --wash:           #121A24;
+  --surface:        #0E141B;
+  --surface-raised: #151D26;
+
+  --oi-blue-600:    #3FB0E8;
+  --oi-blue-500:    #6AC4EF;
+  --oi-blue-100:    #123246;
+  --oi-blue-50:     #0D2433;
+  --oi-indigo-600:  #5C82D4;
+  --oi-red:         #F0474E;
+
+  --panel:          #060F1C;
+  --panel-deep:     #02070F;
+
+  --e-1: 0 1px 2px rgba(0,0,0,.45);
+  --e-2: 0 4px 14px rgba(0,0,0,.5);
+  --e-3: 0 18px 44px rgba(0,0,0,.6);
+  --e-brand: 0 6px 18px -6px rgba(63,176,232,.45);
+  --focus: 0 0 0 3px rgba(63,176,232,.28);
+
+  /* lifted blue with dark text — white on #1094D2 is only 3.1:1 */
+  --action-bg:  #3FB0E8;
+  --action-fg:  #07131F;
+}
+
+/* ============================================================
+   BASE
+   ============================================================ */
+html{ -webkit-text-size-adjust:100%; }
+body{
+  font-family: var(--font);
+  font-size: var(--fs-body);
+  line-height: var(--lh-body);
+  font-weight: var(--w-regular);
+  font-feature-settings: 'ss01','cv11';
+  color: var(--ink);
+  background: var(--surface);
+  -webkit-font-smoothing: antialiased;
+}
+/* every column of figures, ID and currency value */
+.tabular, td.num, .data { font-variant-numeric: tabular-nums; }

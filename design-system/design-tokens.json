@@ -1,0 +1,159 @@
+{
+  "$meta": {
+    "name": "HRMS Portal Design System",
+    "version": "1.0.0",
+    "date": "2026-10-12",
+    "note": "Values marked source 'brand-kit' were read from the supplied logo SVGs and are fixed. Values marked 'extended' were added for product UI and can be changed by the design lead."
+  },
+
+  "color": {
+    "brand": {
+      "blue":   { "value": "#1094D2", "source": "brand-kit", "use": "Primary action, links, active nav, focus" },
+      "indigo": { "value": "#375DA8", "source": "brand-kit", "use": "Secondary, panel depth, HR module" },
+      "red":    { "value": "#E21F27", "source": "brand-kit", "use": "Destructive and critical only" },
+      "ink":    { "value": "#111111", "source": "brand-kit", "use": "Wordmark, headings, primary text" },
+      "grey":   { "value": "#666666", "source": "brand-kit", "use": "Tagline, secondary text" },
+      "greyLight": { "value": "#C7CCD6", "source": "brand-kit", "use": "Tagline on dark, rule weight, default border" }
+    },
+    "blue":   { "50": "#EDF7FC", "100": "#D3EDF9", "500": "#3FB0E8", "600": "#1094D2", "700": "#0A6FA1" },
+    "indigo": { "50": "#EEF2FA", "600": "#375DA8", "700": "#2A477F" },
+    "red":    { "50": "#FDECEC", "600": "#E21F27", "700": "#B5161D" },
+    "neutral": {
+      "surface": "#FFFFFF",
+      "wash":    "#F5F7FA",
+      "hair":    "#E6E9EF",
+      "line":    "#C7CCD6",
+      "ink30":   "#9AA3AE",
+      "ink50":   "#666666",
+      "ink70":   "#4A4A4A",
+      "ink":     "#111111",
+      "$source": "extended"
+    },
+    "panel": {
+      "panel":     "#0C1A2E",
+      "panelDeep": "#060F1C",
+      "onPanel":   "#FFFFFF",
+      "onPanelDim":"#C7CCD6",
+      "$source":   "extended"
+    },
+    "functional": {
+      "success":   { "solid": "#0E8A5F", "bg": "#E7F5EF" },
+      "warning":   { "solid": "#B87503", "bg": "#FDF3E3" },
+      "danger":    { "solid": "#E21F27", "bg": "#FDECEC" },
+      "info":      { "solid": "#1094D2", "bg": "#EDF7FC" },
+      "neutral":   { "solid": "#4A4A4A", "bg": "#F0F1F3" },
+      "$source":   "extended"
+    },
+    "module": {
+      "hr":        { "key": "#375DA8", "tint": "#EEF2FA" },
+      "it":        { "key": "#1094D2", "tint": "#EDF7FC" },
+      "inventory": { "key": "#0E8A5F", "tint": "#E7F5EF" },
+      "admin":     { "key": "#4A4A4A", "tint": "#F0F1F3" },
+      "$source":   "extended"
+    },
+    "action": {
+      "light": { "bg": "#1094D2", "fg": "#FFFFFF" },
+      "dark":  { "bg": "#3FB0E8", "fg": "#07131F", "note": "White on #1094D2 is 3.1:1 — below AA for 14px" }
+    },
+    "dark": {
+      "surface": "#0E141B", "surfaceRaised": "#151D26", "wash": "#121A24",
+      "hair": "#1B2531", "line": "#273340",
+      "ink": "#F4F7FA", "ink70": "#C7CCD6", "ink50": "#8D99A6", "ink30": "#5E6B7A",
+      "panel": "#060F1C", "panelDeep": "#02070F",
+      "blue600": "#3FB0E8", "blue500": "#6AC4EF", "blue100": "#123246", "blue50": "#0D2433",
+      "indigo600": "#5C82D4", "red": "#F0474E"
+    }
+  },
+
+  "font": {
+    "family": "'Manrope', 'Inter', 'Segoe UI', system-ui, -apple-system, sans-serif",
+    "featureSettings": "'ss01', 'cv11'",
+    "variantNumeric": "tabular-nums",
+    "licence": "SIL Open Font Licence 1.1",
+    "weight": {
+      "regular": 400, "medium": 500, "semibold": 600, "bold": 700, "extrabold": 800,
+      "unused": [200, 300]
+    },
+    "scale": {
+      "display":    { "size": 40, "line": 48, "weight": 800, "tracking": "-0.02em",  "mobileSize": 30, "mobileLine": 38 },
+      "h1":         { "size": 32, "line": 40, "weight": 800, "tracking": "-0.02em",  "mobileSize": 26, "mobileLine": 34 },
+      "h2":         { "size": 24, "line": 32, "weight": 700, "tracking": "-0.015em", "mobileSize": 20, "mobileLine": 28 },
+      "h3":         { "size": 20, "line": 28, "weight": 700, "tracking": "-0.01em" },
+      "h4":         { "size": 18, "line": 26, "weight": 600, "tracking": "-0.01em" },
+      "bodyLg":     { "size": 16, "line": 26, "weight": 400, "tracking": "0",        "mobileSize": 15, "mobileLine": 24 },
+      "body":       { "size": 14, "line": 22, "weight": 400, "tracking": "0" },
+      "bodyStrong": { "size": 14, "line": 22, "weight": 600, "tracking": "0" },
+      "label":      { "size": 13, "line": 18, "weight": 600, "tracking": "0.01em" },
+      "caption":    { "size": 12, "line": 16, "weight": 500, "tracking": "0.01em" },
+      "overline":   { "size": 11, "line": 14, "weight": 700, "tracking": "0.12em", "transform": "uppercase" },
+      "data":       { "size": 14, "line": 20, "weight": 500, "tracking": "0", "numeric": "tabular-nums" }
+    }
+  },
+
+  "space": { "1": 4, "2": 8, "3": 12, "4": 16, "5": 20, "6": 24, "8": 32, "10": 40, "12": 48, "16": 64, "20": 80, "base": 4 },
+
+  "radius": { "sm": 6, "md": 10, "lg": 14, "xl": 20, "pill": 999 },
+
+  "elevation": {
+    "1": "0 1px 2px rgba(17,17,17,.06), 0 1px 3px rgba(17,17,17,.04)",
+    "2": "0 4px 12px rgba(17,17,17,.08), 0 1px 3px rgba(17,17,17,.05)",
+    "3": "0 16px 40px rgba(17,17,17,.12), 0 2px 8px rgba(17,17,17,.06)",
+    "brand": "0 6px 18px -6px rgba(16,148,210,.55)",
+    "focus": "0 0 0 3px #D3EDF9"
+  },
+
+  "motion": {
+    "instant": { "duration": 100, "easing": "ease-out" },
+    "fast":    { "duration": 160, "easing": "cubic-bezier(.4,0,.2,1)" },
+    "base":    { "duration": 240, "easing": "cubic-bezier(.4,0,.2,1)" },
+    "slow":    { "duration": 400, "easing": "cubic-bezier(.2,0,0,1)" },
+    "rules": ["animate opacity and transform only", "entrances travel 8px max", "no bounce or overshoot", "honour prefers-reduced-motion"]
+  },
+
+  "control": { "height": 48, "heightCompact": 36, "heightMobile": 50, "formColumn": 400, "formColumnMax": 480, "fieldGap": 28, "fieldGapMobile": 20 },
+
+  "layout": {
+    "frame": { "width": 1440, "height": 900 },
+    "columns": 12, "gutter": 24,
+    "pageMargin": { "desktop": 64, "tablet": 32, "mobile": 20 },
+    "maxWidth": 1440,
+    "sidebar": 260, "sidebarRail": 72, "topbar": 64, "drawer": 480,
+    "modal": { "sm": 480, "md": 640, "lg": 800 },
+    "breakpoints": { "mobile": 0, "tablet": 640, "laptop": 1024, "desktop": 1440 },
+    "zIndex": { "base": 0, "sticky": 10, "chrome": 20, "dropdown": 30, "drawer": 40, "modal": 50, "toast": 60 },
+    "scrim": { "light": "rgba(12,26,46,.55)", "dark": "rgba(2,7,15,.7)" }
+  },
+
+  "icon": {
+    "set": "Lucide", "licence": "MIT", "grid": 24,
+    "stroke": { "at24": 1.8, "at16to18": 2 },
+    "cap": "round", "join": "round", "color": "currentColor",
+    "sizes": { "inButton": 16, "inField": 18, "nav": 20, "emptyState": 24 }
+  },
+
+  "logo": {
+    "minimum": {
+      "fullScreen": "180px", "fullPrint": "45mm",
+      "compactScreen": "140px", "compactPrint": "32mm",
+      "iconScreen": "24px", "iconPrint": "8mm"
+    },
+    "clearSpace": "x, where x = height of the atom mark",
+    "placements": {
+      "signInPanel": { "lockup": "full-dark", "width": 380 },
+      "sidebar": { "lockup": "compact-dark", "width": 144 },
+      "sidebarRail": { "lockup": "icon-dark", "width": 26 },
+      "lightTopBar": { "lockup": "compact-light", "width": 150 },
+      "emailSignature": { "lockup": "compact-light-250px.png", "width": 250 }
+    }
+  },
+
+  "format": {
+    "date": "D MMM YYYY",
+    "dateTime": "D MMM · HH:mm",
+    "time": "24-hour",
+    "relativeCutoff": "24 hours",
+    "currency": "symbol, space, local grouping",
+    "spelling": "en-GB",
+    "lang": "en-GB"
+  }
+}
